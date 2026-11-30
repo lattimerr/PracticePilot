@@ -1,0 +1,4 @@
+project_id = "practicepilot"
+
+[functions.consultancy-copilot]
+verify_jwt = true

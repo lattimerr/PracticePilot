@@ -1,0 +1,21 @@
+NORTHSTAR ADVISORY — SAMPLE COMPANY PROFILE
+
+Note: Northstar Advisory is a fictional consultancy created only for demonstrating the PracticePilot prototype. It is not a real company.
+
+Overview
+Northstar Advisory is a Kampala-based fictional management consultancy that supports growing organisations with operational improvement, strategy execution and organisational development.
+
+Service lines
+1. Operational diagnostics: review workflows, identify bottlenecks, map processes and recommend improvements.
+2. Strategy execution: translate strategic priorities into initiatives, milestones, responsibilities and performance measures.
+3. Business research: conduct stakeholder interviews, desk research and market assessments.
+4. Change and capability: design staff engagement, training plans and practical implementation support.
+
+Delivery approach
+A typical engagement has five stages: discovery, diagnosis, design, validation and implementation support. Each engagement should have an agreed scope, named client counterpart, deliverables, milestones and approval points.
+
+Quality principles
+Recommendations should be supported by evidence. Client assumptions must be labelled. Drafts must be reviewed by a consultant before external distribution. Client information is confidential and should only be shared with authorised people.
+
+Proposal conventions
+A proposal should normally include an executive summary, client context, objectives, scope, deliverables, methodology, indicative timeline, assumptions, client responsibilities, risks, fees and next steps. Fees and contractual terms must be confirmed by an authorised person; do not invent them.

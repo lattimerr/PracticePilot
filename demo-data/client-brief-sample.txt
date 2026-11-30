@@ -1,0 +1,32 @@
+MIREMBE FOODS LTD — SAMPLE CLIENT BRIEF
+
+Note: Mirembe Foods Ltd is a fictional client created only for a PracticePilot product demonstration. It is not a real company and contains no real client information.
+
+Client overview
+Mirembe Foods Ltd is a fictional Kampala-based food processing business with a growing distribution footprint. The company wants to improve the reliability and efficiency of its procurement, inventory and order fulfilment processes.
+
+Current challenges reported by the client
+- Purchase requests are submitted through multiple channels, making approval status difficult to track.
+- Inventory records are updated inconsistently across teams.
+- Management receives operational reports later than desired.
+- Staff responsibilities at hand-off points are not always clear.
+
+Requested support
+The client is considering a six-week operational efficiency assessment. The consultancy may review current processes, interview relevant staff, map key workflows, identify bottlenecks and prepare a prioritised improvement roadmap.
+
+Potential deliverables for discussion
+- Discovery and stakeholder interview summary.
+- Current-state process maps for procurement and inventory.
+- Findings and root-cause analysis.
+- Prioritised recommendations with effort and impact considerations.
+- Management readout and implementation roadmap.
+
+Open questions to confirm
+- Number of sites and staff to be included.
+- Availability and quality of existing process documents and operational data.
+- Client project sponsor and day-to-day counterpart.
+- Whether implementation support and staff training are in scope.
+- Budget, fees and final timeline.
+
+Important
+This brief is a demonstration scenario. Confirm all real client requirements, dates, costs and commitments directly with the client before using them in an actual proposal.
